@@ -1,4 +1,4 @@
-# Genimage 완벽 사용 가이드 — Chrome 확장 프로그램 설치부터 실전 이미지 생성까지 (v0.3.2)
+# Genimage 완벽 사용 가이드 — Chrome 확장 프로그램 설치부터 실전 이미지 생성까지 (v0.1.3)
 
 ![Genimage 가이드 표지](images/cover-genimage-guide.jpg)
 
@@ -7,7 +7,7 @@ AI 이미지 생성을 하다 보면 "조명, 구도, 비율, 금지 사항(워�
 - **별도 API 키 불필요**: 이미 로그인된 브라우저 탭을 그대로 활용합니다.
 - **개인정보·텔레메트리 없음**: 설정과 전송 히스토리는 모두 내 PC(`chrome.storage.local`)에만 저장됩니다.
 - **한글 사용 가능 여부**: **지원 ✅** (한국어 UI 기본 제공, 자유 텍스트 한글 입력 가능, 이미지 내 한글 문구 생성은 `한글 정확도 강제` 토글로 보조)
-- **버전 기준**: Genimage `v0.3.2` (Chrome 114 이상)
+- **버전 기준**: Genimage `v0.1.3` (Chrome 114 이상)
 
 ---
 
@@ -28,7 +28,7 @@ Genimage는 Chrome 웹 스토어 대신 **배포용 ZIP 패키지(`genimage-vX.Y
 > **배포본에는 실행에 필요한 파일(`manifest.json`, 번들·압축된 JS, 데이터, 아이콘)만 포함**되어 있어 별도 빌드 도구(Node.js 등) 없이 바로 설치할 수 있습니다.
 
 ### 1단계. 배포 ZIP 내려받기 및 압축 해제
-1. [Releases](https://github.com/eyspark/genimage-releases/releases/latest)에서 최신 버전의 **`genimage-0.3.2.zip`** 파일을 다운로드합니다.
+1. [Releases](https://github.com/eyspark/genimage-releases/releases/latest)에서 최신 버전의 **`genimage-0.1.3.zip`** 파일을 다운로드합니다.
 2. 원하는 폴더(예: `C:\Extensions\genimage` 또는 `~/Extensions/genimage`)에 압축을 풉니다.
 3. 압축을 푼 폴더 안에 **`manifest.json`** 파일이 바로 있는지 확인합니다.
 
@@ -39,7 +39,7 @@ Genimage는 Chrome 웹 스토어 대신 **배포용 ZIP 패키지(`genimage-vX.Y
 ### 3단계. 압축해제된 확장 프로그램 로드
 1. 왼쪽 위의 **압축해제된 확장 프로그램 로드** 버튼을 클릭합니다.
 2. 1단계에서 압축을 푼 **폴더**(`manifest.json`이 들어 있는 폴더)를 선택합니다.
-3. 확장 프로그램 목록에 **Genimage `0.3.2`** 카드가 표시되면 설치 완료입니다.
+3. 확장 프로그램 목록에 **Genimage `0.1.3`** 카드가 표시되면 설치 완료입니다.
 
 > **설치 후 주의**: Chrome은 압축을 푼 폴더를 계속 참조합니다. 설치가 끝난 뒤 해당 폴더를 삭제하거나 다른 위치로 옮기지 마세요.
 
@@ -207,7 +207,7 @@ photo-realistic rendering, over-saturated digital colors, gibberish text in anno
 
 ## 6. 다른 프로젝트(예: 자동 블로그 작성기)에서 재사용하기
 
-`v0.3.2`부터는 Chrome을 띄우지 않고도 Node ESM 또는 CLI로 동일한 프롬프트 조립 엔진을 호출할 수 있습니다.
+`v0.1.3`부터는 Chrome을 띄우지 않고도 Node ESM 또는 CLI로 동일한 프롬프트 조립 엔진을 호출할 수 있습니다.
 
 - **Node ESM**:
   ```js
