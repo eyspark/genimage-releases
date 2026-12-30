@@ -205,6 +205,44 @@ photo-realistic rendering, over-saturated digital colors, gibberish text in anno
 
 ---
 
+## 5-1. 칩 선택만으로 만든 5종 앨범 (자유 텍스트 입력 없음)
+
+직접 영문 문장을 쓰지 않아도 **사용사례와 옵션 칩만 클릭**해서 아래와 같이 전혀 다른 결의 이미지를 만들 수 있습니다.
+
+### ① 인물 프로필 (`profile-avatar`)
+![앨범 1 인물 프로필](images/album01.jpg)
+
+- **Positive**: `Influencer/model, Korean, female, 28 years old, Head-and-shoulders, shallow depth of field, subject slightly off-center, photorealistic, cinematic film still, shot on Leica M11 with 50mm Summilux f/1.4, Kodak Portra 400, natural skin texture, soft falloff, true-to-life tones, No text, 4:5 portrait, 4K resolution, single frame, not a contact sheet, not a moodboard`
+- **Negative**: `plastic or waxy skin texture, CGI artifacts (extra fingers, melted ears, asymmetric eyes), watermarks / stock-photo logos, moodboard / contact sheet`
+
+### ② 도시 · 명소 (`social-media` — 국가→명소 체인)
+![앨범 2 도시 명소 북촌 한옥마을](images/album02.jpg)
+
+- **선택 칩**: `subjectKind: urban/street` · `country: Korea` · `subCategoryUrban: historic-oldtown` · `urbanLocation: Bukchon Hanok Village, Seoul` · `Leica Q3 28mm` · `Kodak Gold 200` · `subtle film grain` · `16:9 horizontal`
+- **Positive**: `Urban/street, Korea, Historic/old town, set in Bukchon Hanok Village, Seoul, centered single subject with negative space, diagonal leading lines, thumb-stoppable, single focal point, photorealistic, cinematic film still, shot on Leica Q3 with 28mm Summilux f/1.7, Kodak Gold 200, subtle film grain across frame, vibrant but cohesive palette, No text, 16:9 horizontal, 4K resolution, single finished post, not a carousel sheet`
+- **Negative**: `carousel or slide-deck layout, watermarks / stock-photo logos, gibberish / placeholder text, fake handle or fake username`
+
+### ③ 미니멀 포스터 (`poster-flyer`)
+![앨범 3 미니멀 포스터](images/album03.jpg)
+
+- **Positive**: `Text/typography, Centered + negative space, headline upper 70%, info strip lower 30%, generous negative space, Apple keynote minimal, minimalism, bold flat color blocks, Huge headline, 정확한 한글, 난독 금지, 타이틀 철자 정확, 헤드라인: 'Genimage', 3:4 vertical, Print 300dpi, single finished poster, no moodboard, no grid, no series`
+- **Negative**: `yellowed-paper / aged-parchment texture, rounded card frames, watermarks / signatures / stock-photo overlays, moodboard / grid / process sheet, gibberish / placeholder / misspelled text`
+
+### ④ 조선시대 사극 · 진경산수화 (`joseon-dynasty`)
+![앨범 4 조선시대 진경산수화](images/album04.jpg)
+
+- **선택 칩**: `wide cinematic shot` · `melancholic, contemplative silence` · `Jingyeong sansuhwa (true-view landscape)` · `soft morning fog` · `desaturated ink tones` · `textured hanji paper grain` · `16:9 cinematic widescreen`
+- **Positive**: `historical figure / portrait, Late Joseon — 18–19th C, Korean historical drama scene, cinematic, Wide cinematic, melancholic, contemplative silence, cinematic composition, emotional storytelling, photorealistic, cinematic film still, Jingyeong sansuhwa — true-view, soft morning fog, diffused light, Ink & earth — desaturated, ultra detailed, authentic Korean period aesthetics, 16:9 — cinematic, textured hanji paper grain, cinematic composition`
+- **Negative**: `chinese architecture, pagoda, japanese kimono, samurai, torii gate, CGI artifacts (extra fingers, melted fabric), modern objects, electricity poles, cars`
+
+### ⑤ 제품 마케팅 (`product-marketing`)
+![앨범 5 제품 마케팅 팩샷](images/album05.jpg)
+
+- **Positive**: `Product, Pack-shot + tagline, product occupies 40-60% of frame, photorealistic, premium editorial, high-end studio lighting, No text, 4:5 portrait, 4K resolution, single composed key visual, not a moodboard, not a grid of options`
+- **Negative**: `invented brand logos, gibberish text on packaging, watermarks / stock-photo logos, cheap plastic feel / low-end CGI, lorem ipsum placeholder text`
+
+---
+
 ## 6. 다른 프로젝트(예: 자동 블로그 작성기)에서 재사용하기
 
 `v0.1.3`부터는 Chrome을 띄우지 않고도 Node ESM 또는 CLI로 동일한 프롬프트 조립 엔진을 호출할 수 있습니다.
